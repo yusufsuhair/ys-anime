@@ -60,3 +60,23 @@ The [preset file](../assets/presets/edits.json) lists each layer as a relative f
 ## Editable covers
 
 Open [the landscape thumbnail](../assets/covers/thumbnail.svg) or [portrait cover](../assets/covers/social.svg) in a vector editor with Barlow Condensed Bold installed. Replace the episode art group, keep the contrast layer, edit the episode number and two title lines, then export a PNG at the document size. Preview the centered portrait crop before publishing.
+
+## assets
+
+Select only the production files relevant to the brief. Return their installed paths, exact roles, placement times and source terms. Check the manifest before claiming a file is available. For custom materials use [library](library.md).
+
+## fonts
+
+Match the writing system and tone to one of the four styles above. Return the font path, ASS path and proposed size, outline and margins. Test representative text for glyphs and clipping. Never install system fonts silently.
+
+## vfx
+
+Choose one motivated overlay. Name its file, blend mode, start frame, contact frame and endpoint at the project's rate. Compare with the clean shot. Omit it if it hides the action.
+
+## presets
+
+Match a treatment to the scene, state lead time and tail needs and choose a safe output location. Use the preview command above only for requested previews. Inspect the result before recommending timeline changes.
+
+## music
+
+Audition the four supplied cues against the desired feeling. Return the best fit and one alternative with exact source paths, entry point, dramatic accent and exit. For a timed placement run score. Do not imply that existing cues were newly composed for the student's scene.

@@ -1,0 +1,7 @@
+{
+  "fps": "24",
+  "shots": [
+    {"file": "opening.mp4", "in": 0, "out": 72},
+    {"file": "response.mp4", "in": 12, "out": 84}
+  ]
+}

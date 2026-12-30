@@ -16,3 +16,15 @@ For a 15-second scene try 0–3s for a committed action, 3–6s for new informat
 - **Ending.** Pay off a planted image. Leave time to see the result before black. A sequel hook can be a single unresolved movement.
 
 For a storyboard give one row per shot. Mark the subject's screen side, camera height, lens impression, movement, incoming pose and outgoing pose. Use separate reference frames for generation. A labelled storyboard grid is a planning aid.
+
+## plan
+
+Return a one-sentence premise, stakes, a visual clue, the decision it enables and a timed beat sheet. Trace tactics and changes in advantage. Budget pauses, note reference needs and count proposed generations. Only quote costs from supplied pricing. End with the final image and what remains unresolved. Keep planning in chat.
+
+## storyboard
+
+Produce a numbered shot table with continuous time ranges, composition, camera movement, visible action, dialogue, sound, required references and exit pose. Match each incoming pose to the preceding shot. Check total runtime. Deliver text by default.
+
+## combat
+
+Write one copy-ready 15-second fight prompt unless the student specifies another duration. Use the [prompt language and continuity rules](prompts.md). Begin on a committed move. Establish the tell, counter, visible consequence and change of control. Make the environment remember damage. State each fighter's exit direction. Use action sounds and brief efforts, leaving room for a decision. For longer scenes, continue per segment with a shorter final span as needed.

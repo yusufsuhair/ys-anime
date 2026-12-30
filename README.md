@@ -1,11 +1,35 @@
 <img src="assets/branding/ys-academy-crest.png" width="95" alt="YS Academy">
 
 # YS Academy Anime
-**Student Edition 1.1 · Yusuf Suhair**
+**Student Edition 1.2 · Yusuf Suhair**
 
 Plan an original anime scene, turn it into a shot list and write a generation prompt with **Claude Code** or **Codex**. The first exercise takes a single sentence and needs no video software or generation credits.
 
-## Inside v1.1
+## 46 commands in one skill
+
+Choose a command after the skill name. Claude Code uses a slash and Codex uses a dollar sign. Only one installation is needed per tool.
+
+| Goal | Claude Code | Codex |
+| --- | --- | --- |
+| See the menu | `/ys-anime help` | `$ys-anime help` |
+| Review a whole cut without edits | `/ys-anime audit full cut.mp4` | `$ys-anime audit full cut.mp4` |
+| Start production | `/ys-anime full A 15-second rooftop rescue` | `$ys-anime full A 15-second rooftop rescue` |
+| Check an encode | `/ys-anime qc final.mp4` | `$ys-anime qc final.mp4` |
+
+**Audit** inspects the supplied cut and reports timestamped findings. **Full** starts from your brief, footage or working cut and continues through available production steps. Generation and publishing stay with you. Editing depends on local tools and source access. Request export explicitly.
+
+[Open the complete command menu](SKILL.md) · [Follow the worked examples](examples/workflows.md)
+
+- **Start and review** — `help`, `full`, `audit`, `qc`
+- **Direct** — `plan`, `storyboard`, `prompt`, `combat`, `sequel`, `cast`, `continuity`
+- **Edit picture** — `selection`, `post`, `camera`, `flashback`, `commercial`, `comedy`, `reaction`, `gadget`, `miniature`, `callback`, `ending`
+- **Perform and mix** — `voice`, `lipsync`, `dialogue`, `subtitles`, `score`, `sfx`, `sound`, `mix`, `polish`
+- **Manage assets** — `library`, `collect`, `cleanup`, `assets`, `fonts`, `vfx`, `presets`, `music`
+- **Deliver** — `export`, `upscale`, `vertical`, `cover`, `caption`, `release`, `upload`
+
+Optional local tools require Python 3.9+, FFmpeg with libx264 and ffprobe. The [rough cut helper](references/full.md) assembles selected frame ranges from an editable cut list. The [audit guide](references/audit.md), [library guide](references/library.md) and [delivery guide](references/release.md) include terminal examples. For a measured audit, the scanner checks the first video and audio streams. The assistant reports which playback checks it could perform.
+
+## Included assets
 
 - 18 sound effects and ambience clips, plus four 24-second instrumental cues
 - Four fonts and [styled subtitle examples](assets/previews/subtitles.png)
@@ -46,7 +70,7 @@ $ys-anime plan A kite racer sacrifices her lead to save a rival's broken kite. G
 
 Both commands install for your user account. To install in just one project, open its directory and replace `-g` with `-p`. If the skill is missing, restart your tool.
 
-Already installed v1.0? Back up any local edits and rerun the same install command for your tool. The complete kit takes about 56 MB. Try `/ys-anime assets Pick a subtitle preset and two sounds for a quiet rooftop scene.` In Codex use `$ys-anime`.
+Updating from an earlier version? Back up any local edits and rerun the same install command for your tool. The complete kit takes about 56 MB. Try `/ys-anime assets Pick a subtitle preset and two sounds for a quiet rooftop scene.` In Codex use `$ys-anime`.
 
 ## Manual ZIP installation
 
@@ -76,6 +100,6 @@ Continue in the same conversation. Use `/ys-anime` in Claude Code and `$ys-anime
 - [Command menu](SKILL.md) · [Optional Python and FFmpeg checks](references/review.md)
 - [Attribution artwork](assets/branding/README.md) · [Student license](LICENSE.md)
 
-The package contains instructions, exercises, blank records, credit artwork and two local checkers and a preview renderer. Use your own editor, accounts and cleared media. No automatic generation or publishing is included.
+The package contains instructions, exercises, blank records, credit artwork and local tools for inspection, library management, previews and delivery. Use your own editor, accounts and cleared media. No automatic generation or publishing is included.
 
 © 2026 Yusuf Suhair · YS Academy
