@@ -1,0 +1,18 @@
+{
+  "flashback": {
+    "picture": "eq=saturation=0.62:contrast=0.95:brightness=0.035",
+    "layers": [["vfx/flash.mov", 0], ["sfx/cinematic/transition.wav", -1, -10]]
+  },
+  "entrance": {
+    "picture": "null",
+    "layers": [["vfx/speed-lines.mov", -0.5], ["vfx/dust.mov", 0], ["sfx/cinematic/riser.wav", -4, -12], ["sfx/cinematic/impact.wav", 0, -8]]
+  },
+  "comedy": {
+    "picture": "null",
+    "layers": [["sfx/comedy/reaction.wav", 0.25, -10]]
+  },
+  "finishing": {
+    "picture": "eq=contrast=1.025:saturation=1.04,unsharp=5:5:0.25:5:5:0",
+    "layers": []
+  }
+}

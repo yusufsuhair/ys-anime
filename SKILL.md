@@ -3,7 +3,7 @@ name: ys-anime
 description: "YS Academy student workflow for original anime direction, Kling prompt writing, storyboarding, continuity, scene editing, subtitles, sound and export review. Use when the student requests $ys-anime or asks for anime production guidance."
 ---
 
-# YS Academy Anime · Student Edition 1.0
+# YS Academy Anime · Student Edition 1.1
 
 Teach by producing the requested work, then explain one directing choice the student can try. Answer in the student's language. Respect explicit duration, aspect, language, shot count and existing approvals. For an incomplete brief, infer reversible details and name them. Ask only for essential missing inputs.
 
@@ -13,6 +13,7 @@ Read the first word after the skill name. Natural requests work too. With a bare
 
 | Request | Deliverable | Guide |
 | --- | --- | --- |
+| assets, fonts, vfx, presets, music | Pick matching local files and give exact paths and cue points | [Production kit](references/assets.md) |
 | plan, storyboard, camera | Timed beats or shot table with framing, action, sound and exit pose | [Direction](references/direction.md) |
 | combat, comedy, flashback, ending | One playable scene with a visible reversal | [Direction](references/direction.md) |
 | prompt, sequel | One copy-ready prompt with verified carryover if available | [Prompt guide](references/prompts.md) |
@@ -22,6 +23,8 @@ Read the first word after the skill name. Natural requests work too. With a bare
 | export | Render only when requested and check the encoded file | [Review](references/review.md) |
 | cover, caption, release | Prepare local cover instructions, copy or a release checklist | [Release](references/release.md) |
 | full | Follow the production sequence below, stopping at missing footage or approvals | All relevant guides |
+
+For sound, score, subtitle styling, overlays, covers and editing, consult the [production kit](references/assets.md) first. Prefer a suitable included file when the student has no preferred source. Confirm the installed path and audition before selecting. Keep presets optional. Run preview_edit.py only for requested local previews. Preserve original media and avoid stacking effects by default.
 
 ## Production sequence
 

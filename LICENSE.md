@@ -13,3 +13,9 @@ Keep this license and creator credit with your copies. Do not redistribute, rese
 ## Copyright and trademarks
 
 The supplied YS Academy crest and Yusuf Suhair creator marks are provided for optional, accurate course or instructor attribution in work made with this skill, including commercial videos. You may resize them proportionally and include them in the finished work. Do not alter the artwork, distribute the separate logo files, use them as your own identity or imply that Yusuf Suhair or YS Academy created, endorsed or sponsored your production. Other uses require separate permission.
+
+## Production assets in version 1.1
+
+Enrolled students may edit and incorporate the supplied sound effects, AI-generated instrumental cues, visual effects, subtitles, cover designs and editing presets into finished personal or commercial projects under the terms above. The standalone files remain subject to the course distribution restrictions. No exclusivity is promised for generated material.
+
+The bundled font files are separately licensed under the SIL Open Font License 1.1. Its terms govern those files, including redistribution. Each family includes the original copyright and license notice. See [the asset manifest](assets/manifest.csv) for details.

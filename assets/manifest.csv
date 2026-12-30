@@ -1,0 +1,49 @@
+path,source,terms,sha256
+assets/branding/README.md,Yusuf Suhair / YS Academy,LICENSE.md,9f6e97a66725be251262e8947fe71bd624323f203e0273722783a7d1b93d2f0a
+assets/branding/social-handles.png,Yusuf Suhair / YS Academy,LICENSE.md,f28467b1dcbc654426d920c7d1fecdbd4c9643dffbdbfd86d7a06708b054c644
+assets/branding/ys-academy-crest.png,Yusuf Suhair / YS Academy,LICENSE.md,b5d7a1f617740cbdab755b0f90cb2bd4c6fe63dba24087fe0f4c74cc2435017b
+assets/branding/yusuf-suhair.png,Yusuf Suhair / YS Academy,LICENSE.md,df58353cb10967bf0e7d4bae4c324cef47944d67af06c232176c38ac634d03bc
+assets/covers/social.svg,YS Academy original SVG,LICENSE.md,0463c3fec0bdc0cf1f27bd9227674dc7737243209727c9bdbfa38949602f60a0
+assets/covers/thumbnail.svg,YS Academy original SVG,LICENSE.md,80ae632f13420f8e79cb37131856ccc0235b9a59cbaf02eeded4e5243fae51ae
+assets/fonts/bangers/Bangers-Regular.ttf,https://github.com/google/fonts/tree/main/ofl/bangers,assets/fonts/bangers/OFL.txt,4160a7311de9342674cce9160cde9fcbb30f48190397d86ff1b70b455af65824
+assets/fonts/bangers/OFL.txt,https://github.com/google/fonts/tree/main/ofl/bangers,assets/fonts/bangers/OFL.txt,01f0dea3bc499f7fcc471577fe3a8d7df6e74e6b456d2228b767a239740811ae
+assets/fonts/barlowcondensed/BarlowCondensed-Bold.ttf,https://github.com/google/fonts/tree/main/ofl/barlowcondensed,assets/fonts/barlowcondensed/OFL.txt,e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65
+assets/fonts/barlowcondensed/OFL.txt,https://github.com/google/fonts/tree/main/ofl/barlowcondensed,assets/fonts/barlowcondensed/OFL.txt,10b0e6bb43166a50fbe7cde2895bd7f703738a5da843acb5c97c95dc9ea26817
+assets/fonts/lora/Lora[wght].ttf,https://github.com/google/fonts/tree/main/ofl/lora,assets/fonts/lora/OFL.txt,822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7
+assets/fonts/lora/OFL.txt,https://github.com/google/fonts/tree/main/ofl/lora,assets/fonts/lora/OFL.txt,6d6bc7bbb828514925dabcaf89e4771398d12c60dd1cb2bbb90eea129535d0f4
+assets/fonts/mochiypopone/MochiyPopOne-Regular.ttf,https://github.com/google/fonts/tree/main/ofl/mochiypopone,assets/fonts/mochiypopone/OFL.txt,9e009430e1316c271a5f34759c6b65fc343c4e806f193042528887e7235a92c6
+assets/fonts/mochiypopone/OFL.txt,https://github.com/google/fonts/tree/main/ofl/mochiypopone,assets/fonts/mochiypopone/OFL.txt,866bc0645ae935130fd51429d2ec96ad2088858f2f04a1dd90ec2e88c23b0600
+assets/music/battle.wav,OpenAI Sound / generated for YS Academy,LICENSE.md,2ad317d94697c0eb08d90e905d75520113db163cdfb1fc29f3d8d882d7e49a19
+assets/music/comedy.wav,OpenAI Sound / generated for YS Academy,LICENSE.md,c303a0f4acf78776367a42c06a565458980abe53810f4cbceacc7e30b60b6dbb
+assets/music/emotional.wav,OpenAI Sound / generated for YS Academy,LICENSE.md,17f442407671034418caee8a02d7439f4d2a84f7bd95da22263a39664e3bc95d
+assets/music/suspense.wav,OpenAI Sound / generated for YS Academy,LICENSE.md,53105c08b91b6787537731ffbca5ff47562bcabfc187b59ebe1b8fc0f59cef22
+assets/presets/edits.json,YS Academy edit settings,LICENSE.md,0b486bcff507e02070420e2b9d26b2dda22e3742c0f611aa9f387e38b36eda11
+assets/previews/social.png,YS Academy cover or subtitle render,LICENSE.md,8803bb13fc62ed6e98cf3d5cd42bb9a3a0b93b73cc895c88ae91cca851cc157d
+assets/previews/subtitles.png,YS Academy cover or subtitle render,LICENSE.md,11c775b848cbccf1712fbe0eb1c1fe0f9e80855ebe365138e9aecea406040d02
+assets/previews/thumbnail.png,YS Academy cover or subtitle render,LICENSE.md,39a56068285ab86c1349bb8e2f62e52135c5de8dbb1313679d5a199de2c66fcf
+assets/sfx/cinematic/impact.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,4a68d9d941df72b5376ddaf5954ec57b88f1b51227802575feb07c00a3c0921f
+assets/sfx/cinematic/riser.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,966bb6e5a06defedaf4115d6fa5deaa21f7356e15234959fb2d736dfc4c1c15a
+assets/sfx/cinematic/tension.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,41f077927988ca53d9242b6080feafeb385179b2d017aad8e4e28a65a0f1dc77
+assets/sfx/cinematic/transition.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,fad698ff313047d006e6fdfc78c516e02a8f0042b3185d27b7282650f57e82a5
+assets/sfx/combat/clash.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,842c39daed1dce558f517d931190074936bf9b3df0d8e1d18669f10cd7506a42
+assets/sfx/combat/explosion.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,55fe3febe741d9387c659bd62199896246b3236bf55575520bd309a45addd37d
+assets/sfx/combat/kick.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,93f860ced179fa53906ba9d3c10472fd7ee679f1c553285ca7b866a6374e0e9f
+assets/sfx/combat/punch.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,ac28d4e723ed74d73012a3d0d186543d2adb31c33f4e7f1fcc84f103488cb5aa
+assets/sfx/combat/whoosh.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,ccd5b1899e388114bd47ac5129ba071bfd45533d784f45e9d606770082f3bc2a
+assets/sfx/comedy/awkward.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,e0ae660db816256f36215c005fd4816446969a0473041837e1a89aec51b9c957
+assets/sfx/comedy/pop.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,047aab2d88b30f127b09295a19269f38de0215272034c18b1ac98a3d7821101f
+assets/sfx/comedy/reaction.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,a544e30be17c6e72bd25a2fcb0ae751efd9cea292bc65eb3a133878ad99695e4
+assets/sfx/comedy/sting.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,8fc88cc0a16bb1c58cb1509f3c4d095f48de0dd493074aa20cf0594c4c040062
+assets/sfx/environment/city.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,ce10e923ae3bdc5962ec0bae66bcdde64c349e1f0b03200eff1d5d35c5e0a849
+assets/sfx/environment/footsteps.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,c638bc1239a2adbe529990e0968a1c648b9e3be9912f9cdcfc39e719f2592278
+assets/sfx/environment/forest.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,b9ba4fc07e6fafb82bd65af1ae3f0fb9770c5865153d648e16c47cb1117fe7ce
+assets/sfx/environment/rain.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,db8f6ca36ea68d8d9be0a0de8eb6e2f27363b802875b050b39026b5b349d6485
+assets/sfx/environment/wind.wav,OpenAI Sound / generated and edited for YS Academy,LICENSE.md,3436e13b90ccaa1485064d74ec58bdf8de46e3adc2c9239c54f7ac2793926881
+assets/subtitles/cinematic.ass,YS Academy ASS style,LICENSE.md,0e36bf457f435f7beab07f0ce64d028a38654a9247585d2ac005d45cf7f55981
+assets/subtitles/comedy.ass,YS Academy ASS style,LICENSE.md,eb7b6bd3de112ad7d6abc99bd2774c2262cdb0740da478f3c07e13f3b5696c5a
+assets/subtitles/dialogue.ass,YS Academy ASS style,LICENSE.md,3bb2091db48fe757ef1e4df9e5f94eb7c6406f8951560111b1c34883390bdbb9
+assets/subtitles/japanese.ass,YS Academy ASS style,LICENSE.md,8c801fd10247619d633ec4d903a3aea33356003180e982115a4f62c7860edebe
+assets/vfx/dust.mov,YS Academy procedural animation,LICENSE.md,d6e538697f42dba220a978288e1bac0aab0f256aaa10119d505035551939bd15
+assets/vfx/flash.mov,YS Academy procedural animation,LICENSE.md,9342edb7a2089449d05c4ea71159237cb6636972dbb1577e707d6fed994f0a60
+assets/vfx/impact.mov,YS Academy procedural animation,LICENSE.md,25cf54662d901be300e85e5c5fda2572c3b26c269036a9d3f239e1ccb198a4c6
+assets/vfx/speed-lines.mov,YS Academy procedural animation,LICENSE.md,7d7060f41881bb439ad4c07e54ee33c2d59a95fcb6984efb845a85f8368c28a9

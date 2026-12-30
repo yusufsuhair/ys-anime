@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<title>The Red Thread • YS Academy editable cover</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101832"/><stop offset=".67" stop-color="#5A4766"/><stop offset="1" stop-color="#FF8960"/></linearGradient>
+<linearGradient id="shade" x2="0" y2="1"><stop stop-color="#090f22" stop-opacity="0"/><stop offset="1" stop-color="#090f22"/></linearGradient>
+</defs>
+<g id="replace-with-episode-art">
+<rect width="1080" height="1920" fill="url(#sky)"/>
+<g transform="translate(650 655)">
+<circle r="295" fill="#ffb36e"/><path d="M-440 110 L230 90 L95 110 L440 118 L-230 142 Z M-400 -100 L-10 -125 L-280 -87Z" fill="#ffda97"/>
+<path d="M0 115 C230 320 -385 210 -360 490 S270 625 390 860" fill="none" stroke="#ff443c" stroke-width="9"/>
+<g transform="rotate(22)"><path d="M0 -215 L-155 -60 L0 150 L155 -60Z" fill="#ee3634" stroke="#381931" stroke-width="7"/><path d="M0 -215V150L155 -60Z" fill="#a82039"/><path d="M-155 -60L0 -215L155 -60L0 -113Z" fill="#fff1c9"/><path d="M-155 -60H155M0 -215V150" stroke="#401c26" stroke-width="5"/></g>
+</g>
+<g transform="translate(0 1580)"><path d="M0 134Q390 -4 730 110T1500 40L1920 86V340H0Z" fill="#222241"/><path d="M0 190L960 126L1920 215V340H0Z" fill="#101832"/></g></g>
+<g id="contrast"><rect y="820" width="1080" height="1100" fill="url(#shade)"/></g>
+<g id="editable-type" transform="translate(72 1180)" font-family="Barlow Condensed" font-weight="bold">
+<rect y="-61" width="75" height="9" fill="#ff5847"/>
+<text font-size="41" letter-spacing="6" fill="#ffcd91">EPISODE 01</text>
+<text y="174" font-size="174" fill="#fff3d5">THE RED</text>
+<text y="327" font-size="174" fill="#fff3d5">THREAD</text>
+</g></svg>
