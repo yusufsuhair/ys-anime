@@ -1,0 +1,7 @@
+{
+  "fps": "24", "frames": 360,
+  "lines": [
+    {"text": "May I?", "speech": [72, 96], "subtitle": [72, 100]},
+    {"text": "It’ll get cold.", "speech": [168, 204], "subtitle": [168, 208]}
+  ]
+}

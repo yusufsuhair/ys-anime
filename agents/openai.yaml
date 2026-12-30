@@ -1,0 +1,4 @@
+interface:
+  display_name: "YS Academy Anime"
+  short_description: "Direct, prompt and review original anime scenes"
+  default_prompt: "Use $ys-anime to plan an original 15-second scene with a clear emotional turn."

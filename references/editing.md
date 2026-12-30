@@ -1,0 +1,10 @@
+# Picture, performance and sound
+
+1. **Build the cut.** Label source clips, keep the source frame rate and save a new version. Separate picture, overlays, captions, dialogue, environment, effects and music. Mark the last clean frame of each shot and the first contact frame. Preserve continuous acting when an insert would hide the choice.
+2. **Time the performance.** Listen to one line at a time. Mark the inhale, first voiced sound, stressed syllable and closing consonant. Compare them with mouth openings and closures. Slip the take first, then adjust pauses. If delivery still feels rushed, shorten the phrase or ask for a fresh authorized take.
+3. **Shape the space.** Lay room tone across joins. Keep distant sounds softer and less detailed. For an impact, time the air movement to the approach, the transient to contact, the body sound to recoil and debris to landing. Omit layers that make a light action feel heavy.
+4. **Support the turn.** With cleared music, audition where the strongest change falls against the decision. Try leaving the preceding breath exposed. Preserve natural tempo and allow a tail. Use local volume automation under speech. Compare in stereo, mono and on a small speaker. A loudness reading cannot establish intelligibility.
+5. **Subtitle the final speech.** Transcribe audible words, translate intent, split at natural phrases and verify the speaker. Start near the first sound. Try a 3–5 frame tail if the next cue permits. Aim for at least 0.65 s and at most 22 English characters per second as review thresholds. Shorten text before obscuring an important look. Check contrast against the brightest and darkest frames.
+6. **Polish selectively.** Compare an effect on and off at matched frames. A short shake begins at contact and settles before the reaction. Keep faces readable. Check the entire cut again after timing changes.
+
+When direct editing is unavailable, give a table with timeline in/out, track, exact operation, reason and playback test. Mark it as proposed.
